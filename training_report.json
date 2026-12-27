@@ -1,0 +1,23 @@
+{
+  "framework": "TensorFlow",
+  "tensorflow_version": "2.16.2",
+  "classes": [
+    "Healthy",
+    "Powdery",
+    "Rust"
+  ],
+  "image_size": [
+    225,
+    225
+  ],
+  "epochs_completed": 12,
+  "test_metrics": {
+    "loss": 0.4993070065975189,
+    "accuracy": 0.8266666531562805
+  },
+  "samples": {
+    "train": 1322,
+    "validation": 60,
+    "test": 150
+  }
+}
